@@ -1,0 +1,6 @@
+Understanding computers and operating systems is important for a web developer because it helps them know how software works on hardware.
+It also makes troubleshooting easier.
+Understanding how the internet works helps developers know how websites communicate with servers.
+This knowledge improves security awareness.
+It also helps developers build better and more reliable web applications.
+These fundamentals are the foundation of a successful web development career.

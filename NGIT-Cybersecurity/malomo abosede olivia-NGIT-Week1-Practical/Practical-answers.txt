@@ -1,0 +1,33 @@
+Task 1: File Management
+
+I created a folder named web_basics. Inside it, I created subfolders: notes, projects, and images. Inside the notes folder, I created a file named week1.txt. In the file, I wrote a short paragraph about what I learned in Week 1, including basic computer concepts and web fundamentals.
+
+Task 2: Command Line Practice
+
+Commands Used:
+
+cd web_basics – Navigates into the web_basics folder
+
+mkdir cli_practice – Creates a new folder
+
+cd cli_practice – Moves into the folder
+
+echo Hello > test.txt – Creates a file
+
+rename test.txt myfile.txt – Renames the file
+
+dir – Displays files and folders
+
+These commands helped me practice basic file and folder management using the command line.
+Task 3: VS Code Setup
+I installed Visual Studio Code on my system.
+I opened the web_basics folder using Visual Studio Code.
+Inside the projects folder, I created a file named index.html.
+The first line of HTML code I wrote was:DOCTYPE html
+
+Task 4: Internet and Web Observation
+Domain name: google.com
+Protocol used: HTTPS
+When I press Enter in the browser, the browser sends a request to the server.
+The server processes the request and sends back the webpage files.
+The browser then displays the webpage on the screen.

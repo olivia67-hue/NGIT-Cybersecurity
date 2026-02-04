@@ -1,0 +1,69 @@
+1. Computer, Hardware & Software
+
+A computer is an electronic device that accepts data, processes it according to instructions, and produces output.
+
+Hardware refers to the physical parts of a computer that can be touched. Examples include keyboard, monitor, and hard drive.
+
+Software refers to programs and applications that tell the computer what to do. Examples include Windows OS, Microsoft Word, and Google Chrome.
+
+2. Operating System
+
+An operating system (OS) is system software that manages computer hardware and software resources.
+
+Two primary functions:
+
+Manages hardware resources (CPU, memory, storage)
+
+Provides an interface for users to interact with the computer
+
+
+3. Windows vs Linux
+
+Windows is proprietary, while Linux is open-source
+
+Windows is user-friendly for beginners, Linux is more developer-focused
+
+Windows requires licensing, Linux is mostly free
+
+
+4. Definitions
+
+File: A collection of data stored with a name on a computer
+
+Folder (Directory): A container used to organize files
+
+File extension: The ending of a file name that shows its type (e.g. .txt, .html)
+
+
+5. Command Line
+
+The command line is a text-based interface used to interact with the computer using commands. It is important for developers because it allows faster control, automation, and access to advanced system tools.
+
+6. Internet Terms
+
+Server: A computer that provides data or services to other computers
+
+Browser: Software used to access websites (e.g. Chrome, Firefox)
+
+IP Address: A unique numerical address that identifies a device on a network
+
+DNS: Converts domain names into IP addresses
+
+HTTP vs HTTPS: HTTPS is secure and encrypted, HTTP is not
+
+
+7. Client–Server Model
+
+In the client–server model, the client (browser) requests data and the server responds. Example: When you open Google, your browser requests the page and Google’s server sends it back.
+
+8. Frontend vs Backend
+
+Frontend development focuses on what users see and interact with. Backend development handles server logic, databases, and authentication.
+
+9. Website, Domain & Hosting
+
+A website is a collection of web pages. A domain is the website’s address. Hosting is where the website files are stored. They work together to make a website accessible online.
+
+10. Browser Rendering Process
+
+The browser requests a web page, downloads HTML, CSS, and JavaScript, then displays the page visually to the user.
